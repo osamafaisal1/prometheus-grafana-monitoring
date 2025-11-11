@@ -1,20 +1,10 @@
-🧱 Project: Linux Server Monitoring using Prometheus & Grafana
+<img width="1024" height="1024" alt="architecture diagram" src="https://github.com/user-attachments/assets/2dc17a6b-2c1b-44ed-b8ce-51c5936e634e" />🧱 Project: Linux Server Monitoring using Prometheus & Grafana
 📌 Objective
 
 To monitor real-time system metrics like CPU, Memory, Disk, and Network usage using Prometheus and visualize them with Grafana dashboards.
 
 🧩 Architecture Diagram
-+-----------------+       Scrape Metrics        +---------------------+
-|   Node Exporter | -------------------------> |     Prometheus       |
-| (Ubuntu Server) |                           | (Data Collector)     |
-+-----------------+                            +---------------------+
-                                                    |
-                                                    | Query Data (HTTP)
-                                                    v
-                                             +---------------------+
-                                             |       Grafana       |
-                                             | (Dashboard + Alerts)|
-                                             +---------------------+
+<img width="1024" height="1024" alt="architecture diagram" src="https://github.com/user-attachments/assets/7b012257-067f-4277-9355-a8b829bf7b11" />
 
 ⚙️ Technologies Used
 
