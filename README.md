@@ -1,4 +1,3 @@
-<img width="1024" height="1024" alt="architecture diagram" src="https://github.com/user-attachments/assets/2dc17a6b-2c1b-44ed-b8ce-51c5936e634e" />🧱 Project: Linux Server Monitoring using Prometheus & Grafana
 📌 Objective
 
 To monitor real-time system metrics like CPU, Memory, Disk, and Network usage using Prometheus and visualize them with Grafana dashboards.
